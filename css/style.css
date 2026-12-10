@@ -210,7 +210,7 @@ a { text-decoration: none; }
   transition: transform 0.5s ease;
 }
 
-.case-card:hover img { transform: scale(1.05); }
+a.case-card:hover img { transform: scale(1.05); }
 
 .case-overlay {
   position: absolute;
@@ -223,7 +223,7 @@ a { text-decoration: none; }
   transition: background 0.3s;
 }
 
-.case-card:hover .case-overlay {
+a.case-card:hover .case-overlay {
   background: linear-gradient(to top, rgba(68,38,198,0.92) 0%, rgba(98,68,228,0.4) 55%, transparent 100%);
 }
 
@@ -1441,7 +1441,8 @@ a { text-decoration: none; }
 
 .other-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   gap: 16px;
 }
 
